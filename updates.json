@@ -6,6 +6,11 @@
           "version": "1.6.4",
           "update_link": "https://raw.githubusercontent.com/JGRGJR/EasyStop-updates/main/xpi/easystop-youtube-1.6.4.xpi",
           "update_hash": "sha256:b4a6d08a2951c8efa281c37557a9a17885174e5f14d21f7cb96bc8645963bfea"
+        },
+        {
+          "version": "2.0.1",
+          "update_link": "https://raw.githubusercontent.com/JGRGJR/EasyStop-updates/main/xpi/easystop-2.0.1.xpi",
+          "update_hash": "sha256:083adf250b4cff454276db5ffa657b6bc59ce7eb654ef9bef00cd3c5e195620b"
         }
       ]
     }
