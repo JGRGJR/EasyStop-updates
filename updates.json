@@ -46,6 +46,11 @@
           "version": "2.6.0",
           "update_link": "https://raw.githubusercontent.com/JGRGJR/EasyStop-updates/main/xpi/easystop-2.6.0.xpi",
           "update_hash": "sha256:1ec5c609845326690f7da7960108059b2ab089ef95793c8f065dcf2f766d62c4"
+        },
+        {
+          "version": "2.15.4",
+          "update_link": "https://raw.githubusercontent.com/JGRGJR/EasyStop-updates/main/xpi/easystop-2.15.4.xpi",
+          "update_hash": "sha256:84c5f2f6b049ff86022dd4c806efdceac2106ab844291b264ad1f3b5e2c8d872"
         }
       ]
     }
